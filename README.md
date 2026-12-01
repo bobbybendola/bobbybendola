@@ -86,12 +86,10 @@ Plenty more is in my [repositories](https://github.com/bobbybendola?tab=reposito
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 - **FPGA and EDA:** AMD Vivado, AMD Vitis HLS, Artix-7 (CMOD A7), Altium
 - **Embedded:** ESP32, I2C, SPI, UART, custom PCB design and bring-up
 - **ML and vision:** PyTorch, OpenCV, Ultralytics YOLO
-- **Web:** Next.js, React
 
 ## Get in touch
 
