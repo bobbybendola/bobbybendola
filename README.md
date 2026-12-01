@@ -20,3 +20,18 @@ I'm a Computer Engineering student at UC Irvine (B.S., Dean's Honor List) who li
 I love to build as much as I love to debug after failing. My goal is to accelerate AI through hardware, and I'm actively looking for opportunities in **ASIC design, RTL, FPGA prototyping, and embedded firmware**.
 
 > More detail on my experience, coursework, and photos lives on my site: **[bobbybendola.github.io](https://bobbybendola.github.io/)**
+
+## What I'm interested in
+
+- **ASIC design and RTL**: digital logic, computer architecture, SystemVerilog and Verilog, and verification
+- **FPGA prototyping**: bringing designs up on real boards (Artix-7) with AMD Vivado and Vitis
+- **Optimization**: scaling matrix multiplication from scratch on CPUs, plus CUDA and parallel computing
+- **Embedded systems**: real-time C++ firmware, ESP32 peripherals, sensors, and PCB bring-up
+- **Edge AI**: running ML workloads efficiently on constrained hardware
+
+## Currently
+
+- Researching FPGA acceleration of AI workloads with C++ HLS in AMD Vitis, working with Prof. Sitao Huang and PhD researcher Saptarshi Mitra
+- Building SystemVerilog deep-learning accelerators on FPGAs
+- Scaling matrix multiplication from scratch and benchmarking it on CPU
+- Studying parallel computing and CUDA
