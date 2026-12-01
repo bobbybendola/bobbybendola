@@ -61,7 +61,7 @@ I love to build as much as I love to debug after failing. My goal is to accelera
 
 | Project | What it is |
 | --- | --- |
-| [**skyFall**](https://github.com/bobbybendola/skyFall) | Live re-entry tracker built at Cal Hacks 13.0, using SpacetimeDB and a Monte Carlo corridor on a GX10. |
+| [**skyFall**](https://github.com/bobbybendola/skyFall) | Live re-entry tracker built at Cal Hacks 13.0: forecasts when and where decaying satellites come down and which pieces survive, streamed to a 3D globe. SpacetimeDB is the whole backend, and the physics runs as batched PyTorch CUDA kernels on our ASUS Ascent GX10 (NVIDIA GB10 Grace Blackwell AI supercomputer), simulating tens of thousands of futures per object, about 22x faster than the labeled CPU fallback. |
 | [**forge**](https://github.com/arjvnv/forge-1st-Place-UC-Berkeley-AI-Hackathon-2026-Redis-track) | 1st place, UC Berkeley AI Hackathon 2026 (Redis track). Clinic staff describe a tool in plain English and forge builds, verifies, and permanently saves it, so clinics without engineers can track overdue patients and run reports. |
 | [**bobbybendola.github.io**](https://github.com/bobbybendola/bobbybendola.github.io) | Source for my personal website. |
 | [**PipeDefectDectectionModel**](https://github.com/bobbybendola/PipeDefectDectectionModel) | Ultralytics YOLO model trained locally on a public Kaggle dataset for pipe defect detection. |
