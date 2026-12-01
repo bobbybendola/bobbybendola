@@ -91,3 +91,11 @@ Plenty more is in my [repositories](https://github.com/bobbybendola?tab=reposito
 - **Embedded:** ESP32, I2C, SPI, UART, custom PCB design and bring-up
 - **ML and vision:** PyTorch, OpenCV, Ultralytics YOLO
 - **Web:** Next.js, React
+
+## Get in touch
+
+I'm always open to connect, whether it's hardware, ASIC and FPGA work, or a project idea.
+
+- Website: [bobbybendola.github.io](https://bobbybendola.github.io/)
+- LinkedIn: [stevenkuzhipala](https://www.linkedin.com/in/stevenkuzhipala/)
+- Email: [steven.k.biji@gmail.com](mailto:steven.k.biji@gmail.com)
