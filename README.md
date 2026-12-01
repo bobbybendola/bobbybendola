@@ -50,6 +50,7 @@ I love to build as much as I love to debug after failing. My goal is to accelera
 
 | Project | What it is |
 | --- | --- |
+| **FRND** | Drone-deployed emergency mesh network for communication when infrastructure is down. I worked heavily on the WebSocket layer and the on-device edge LLM assistant. |
 | [**Micromouse**](https://github.com/shrujansriram/Micromouse) | UCI kit mouse project for the IEEE@UCI Micromouse team: a KiCad template for the mouse PCB with setup guide and git workflow. I'm building an autonomous maze-solving mouse for AAMC, from schematic and PCB to firmware. |
 | [**IEEE_OPS_Mini_MP3_Player**](https://github.com/bobbybendola/IEEE_OPS_Mini_MP3_Player) | Mini MP3 player that reads tracks from an SD card, with real-time play, pause, replay, and track switching. |
 | [**IEEE_OPS_Digital-Stopwatch**](https://github.com/bobbybendola/IEEE_OPS_Digital-Stopwatch) | Digital stopwatch built in C++ for the IEEE OPS 25-26 program. |
