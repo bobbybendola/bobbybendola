@@ -62,10 +62,9 @@ I love to build as much as I love to debug after failing. My goal is to accelera
 | Project | What it is |
 | --- | --- |
 | [**skyFall**](https://github.com/bobbybendola/skyFall) | Live re-entry tracker built at Cal Hacks 13.0, using SpacetimeDB and a Monte Carlo corridor on a GX10. |
-| [**CNN_Forward_Pass_Java_MNIST**](https://github.com/bobbybendola/CNN_Forward_Pass_Java_MNIST) | CNN forward pass for MNIST in Java, from my EECS 40 assignments, with my build process. |
-| [**PipeDefectDectectionModel**](https://github.com/bobbybendola/PipeDefectDectectionModel) | Ultralytics YOLO model trained locally on a public Kaggle dataset for pipe defect detection. |
-| [**RoboSub-2026-Recruitment-Challenge-CV-Pipeline**](https://github.com/bobbybendola/RoboSub-2026-Recruitment-Challenge-CV-Pipeline) | OpenCV pipeline for detecting red objects underwater, with Gaussian blur filtering for noise. |
+| [**forge**](https://github.com/arjvnv/forge-1st-Place-UC-Berkeley-AI-Hackathon-2026-Redis-track) | 1st place, UC Berkeley AI Hackathon 2026 (Redis track). Clinic staff describe a tool in plain English and forge builds, verifies, and permanently saves it, so clinics without engineers can track overdue patients and run reports. |
 | [**bobbybendola.github.io**](https://github.com/bobbybendola/bobbybendola.github.io) | Source for my personal website. |
+| [**PipeDefectDectectionModel**](https://github.com/bobbybendola/PipeDefectDectectionModel) | Ultralytics YOLO model trained locally on a public Kaggle dataset for pipe defect detection. |
 
 Plenty more is in my [repositories](https://github.com/bobbybendola?tab=repositories).
 
