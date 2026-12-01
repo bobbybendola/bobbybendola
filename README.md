@@ -17,7 +17,7 @@
 
 I'm a Computer Engineering student at UC Irvine (B.S., Dean's Honor List) who likes building things close to the metal, from RTL and FPGA fabric up to the firmware and software that runs on top of it.
 
-I love to build as much as I love to debug after failing. My goal is to accelerate AI through hardware, and I'm actively looking for opportunities in **ASIC design, RTL, FPGA prototyping, and embedded firmware**.
+I love to build as much as I love to debug after failing. My goal is to accelerate AI through hardware, and I'm actively looking for opportunities in **ASIC design, RTL, FPGA prototyping, embedded firmware, and SWE!**.
 
 > More detail on my experience, coursework, and photos lives on my site: **[bobbybendola.github.io](https://bobbybendola.github.io/)**
 
@@ -50,12 +50,14 @@ I love to build as much as I love to debug after failing. My goal is to accelera
 
 | Project | What it is |
 | --- | --- |
-| **FRND** | Drone-deployed emergency mesh network for communication when infrastructure is down. I worked heavily on the WebSocket layer and the on-device edge LLM assistant. |
-| [**Micromouse**](https://github.com/shrujansriram/Micromouse) | UCI kit mouse project for the IEEE@UCI Micromouse team: a KiCad template for the mouse PCB with setup guide and git workflow. I'm building an autonomous maze-solving mouse for AAMC, from schematic and PCB to firmware. |
+| [**FRND**](https://github.com/vrushang1234/FRND) | Drone-deployed emergency mesh network for communication when infrastructure is down. I worked heavily on the WebSocket layer and the on-device edge LLM assistant. |
+| [**Micromouse**](https://github.com/shrujansriram/Micromouse) | UCI kit mouse project for the IEEE@UCI Micromouse team: a KiCad template for the mouse PCB with setup guide and git workflow. My team and I are building an autonomous maze-solving mouse for AAMC, from schematic and PCB to firmware. |
+| [**Chem-E-Car**](https://github.com/bobbybendola/Chem-E-Car) | C++ embedded control code for UCI's Chem-E Car (fork). |
+| [**IEEE_OPS_Capstone_Rover**](https://github.com/bobbybendola/IEEE_OPS_Capstone_Rover) | My modified version of the UCI IEEE OPS rover. |
 | [**IEEE_OPS_Mini_MP3_Player**](https://github.com/bobbybendola/IEEE_OPS_Mini_MP3_Player) | Mini MP3 player that reads tracks from an SD card, with real-time play, pause, replay, and track switching. |
 | [**IEEE_OPS_Digital-Stopwatch**](https://github.com/bobbybendola/IEEE_OPS_Digital-Stopwatch) | Digital stopwatch built in C++ for the IEEE OPS 25-26 program. |
-| [**IEEE_OPS_Capstone_Rover**](https://github.com/bobbybendola/IEEE_OPS_Capstone_Rover) | My modified version of the UCI IEEE OPS rover. |
-| [**Chem-E-Car**](https://github.com/bobbybendola/Chem-E-Car) | C++ embedded control code for UCI's Chem-E Car (fork). |
+
+
 
 ### Software, ML, and hackathons
 
@@ -63,8 +65,8 @@ I love to build as much as I love to debug after failing. My goal is to accelera
 | --- | --- |
 | [**skyFall**](https://github.com/bobbybendola/skyFall) | Live re-entry tracker built at Cal Hacks 13.0: forecasts when and where decaying satellites come down and which pieces survive, streamed to a 3D globe. SpacetimeDB is the whole backend, and the physics runs as batched PyTorch CUDA kernels on our ASUS Ascent GX10 (NVIDIA GB10 Grace Blackwell AI supercomputer), simulating tens of thousands of futures per object, about 22x faster than the labeled CPU fallback. |
 | [**forge**](https://github.com/arjvnv/forge-1st-Place-UC-Berkeley-AI-Hackathon-2026-Redis-track) | 1st place, UC Berkeley AI Hackathon 2026 (Redis track). Clinic staff describe a tool in plain English and forge builds, verifies, and permanently saves it, so clinics without engineers can track overdue patients and run reports. |
-| [**bobbybendola.github.io**](https://github.com/bobbybendola/bobbybendola.github.io) | Source for my personal website. |
 | [**PipeDefectDectectionModel**](https://github.com/bobbybendola/PipeDefectDectectionModel) | Ultralytics YOLO model trained locally on a public Kaggle dataset for pipe defect detection. |
+| [**bobbybendola.github.io**](https://github.com/bobbybendola/bobbybendola.github.io) | Source for my personal website. |
 
 Plenty more is in my [repositories](https://github.com/bobbybendola?tab=repositories).
 
