@@ -35,3 +35,34 @@ I love to build as much as I love to debug after failing. My goal is to accelera
 - Building SystemVerilog deep-learning accelerators on FPGAs
 - Scaling matrix multiplication from scratch and benchmarking it on CPU
 - Studying parallel computing and CUDA
+
+## Featured projects
+
+### Hardware and FPGA
+
+| Project | What it is |
+| --- | --- |
+| [**Pipelined_RISC-V**](https://github.com/bobbybendola/Pipelined_RISC-V) | Complete RISC-V processor in Verilog, capable of running real code, ported to a CMOD A7 Artix FPGA. Built up from my earlier non-pipelined design. |
+| [**RISC-V-Single-Cycle-Processor**](https://github.com/bobbybendola/RISC-V-Single-Cycle-Processor) | Full single-cycle processor from UCI's EECS 31L (Winter 2026). |
+| [**SOC_HLS_Sandbox**](https://github.com/bobbybendola/SOC_HLS_Sandbox) | Independent HLS and FPGA work in C++ using AMD Vitis and Vivado. |
+
+### Embedded systems and robotics
+
+| Project | What it is |
+| --- | --- |
+| [**IEEE_OPS_Mini_MP3_Player**](https://github.com/bobbybendola/IEEE_OPS_Mini_MP3_Player) | Mini MP3 player that reads tracks from an SD card, with real-time play, pause, replay, and track switching. |
+| [**IEEE_OPS_Digital-Stopwatch**](https://github.com/bobbybendola/IEEE_OPS_Digital-Stopwatch) | Digital stopwatch built in C++ for the IEEE OPS 25-26 program. |
+| [**IEEE_OPS_Capstone_Rover**](https://github.com/bobbybendola/IEEE_OPS_Capstone_Rover) | My modified version of the UCI IEEE OPS rover. |
+| [**Chem-E-Car**](https://github.com/bobbybendola/Chem-E-Car) | C++ embedded control code for UCI's Chem-E Car (fork). |
+
+### Software, ML, and hackathons
+
+| Project | What it is |
+| --- | --- |
+| [**skyFall**](https://github.com/bobbybendola/skyFall) | Live re-entry tracker built at Cal Hacks 13.0, using SpacetimeDB and a Monte Carlo corridor on a GX10. |
+| [**CNN_Forward_Pass_Java_MNIST**](https://github.com/bobbybendola/CNN_Forward_Pass_Java_MNIST) | CNN forward pass for MNIST in Java, from my EECS 40 assignments, with my build process. |
+| [**PipeDefectDectectionModel**](https://github.com/bobbybendola/PipeDefectDectectionModel) | Ultralytics YOLO model trained locally on a public Kaggle dataset for pipe defect detection. |
+| [**RoboSub-2026-Recruitment-Challenge-CV-Pipeline**](https://github.com/bobbybendola/RoboSub-2026-Recruitment-Challenge-CV-Pipeline) | OpenCV pipeline for detecting red objects underwater, with Gaussian blur filtering for noise. |
+| [**bobbybendola.github.io**](https://github.com/bobbybendola/bobbybendola.github.io) | Source for my personal website. |
+
+Plenty more is in my [repositories](https://github.com/bobbybendola?tab=repositories).
