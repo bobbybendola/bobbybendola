@@ -75,3 +75,19 @@ Plenty more is in my [repositories](https://github.com/bobbybendola?tab=reposito
 - **Embedded Engineer, AAMC Micromouse**: building an autonomous maze-solving robot from scratch, from schematic and PCB to firmware
 - **Embedded Systems Lab Instructor, UCI IEEE OPS**: teaching low-level C++, ESP32 peripherals, communication protocols, PCB assembly, soldering, and hardware debugging
 - **Technical Director, UCI Engineering Student Council**: leading web development for the ESC website and the EScan attendance platform (Next.js, QR-based registration, automated backend)
+
+## Tech stack
+
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1f2937?style=flat-square)
+![Verilog](https://img.shields.io/badge/Verilog-1f2937?style=flat-square)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+- **FPGA and EDA:** AMD Vivado, AMD Vitis HLS, Artix-7 (CMOD A7), Altium
+- **Embedded:** ESP32, I2C, SPI, UART, custom PCB design and bring-up
+- **ML and vision:** PyTorch, OpenCV, Ultralytics YOLO
+- **Web:** Next.js, React
