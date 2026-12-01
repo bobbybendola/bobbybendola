@@ -66,3 +66,12 @@ I love to build as much as I love to debug after failing. My goal is to accelera
 | [**bobbybendola.github.io**](https://github.com/bobbybendola/bobbybendola.github.io) | Source for my personal website. |
 
 Plenty more is in my [repositories](https://github.com/bobbybendola?tab=repositories).
+
+## Experience
+
+- **FPGA Hardware Acceleration Researcher**: synthesizing and optimizing code with AMD Vivado and C++ HLS in Vitis to accelerate AI workloads on FPGAs
+- **Embedded Systems Engineer, UCI AIChE Chem-E Car**: wrote C++ control firmware for color sensors, motor drivers, and linear actuators; designed and assembled the Luminol v1 custom PCB; optimized I2C communication to cut sensor latency by 50%
+- **Motor Engineer, UCI ZotSun Solar Racing**: assembled, soldered, and stress-tested motor-contactor PCBs from Altium schematics; integrated high-voltage power across a 96V battery, motor controller, and MPPTs
+- **Embedded Engineer, AAMC Micromouse**: building an autonomous maze-solving robot from scratch, from schematic and PCB to firmware
+- **Embedded Systems Lab Instructor, UCI IEEE OPS**: teaching low-level C++, ESP32 peripherals, communication protocols, PCB assembly, soldering, and hardware debugging
+- **Technical Director, UCI Engineering Student Council**: leading web development for the ESC website and the EScan attendance platform (Next.js, QR-based registration, automated backend)
