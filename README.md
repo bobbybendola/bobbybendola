@@ -1,7 +1,7 @@
 <h1 align="center">Steven Kuzhipala</h1>
 
 <p align="center">
-  Computer Engineering @ UC Irvine &nbsp;·&nbsp; ASIC design, FPGA, optimization, embedded systems
+  Computer Engineering @ UC Irvine &nbsp;·&nbsp; ASIC design, FPGA, optimization, embedded systems and AI
 </p>
 
 <p align="center">
